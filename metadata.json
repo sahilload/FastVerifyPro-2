@@ -1,0 +1,6 @@
+{
+  "name": "FastVerify Pro",
+  "description": "Progressive Web App for generating Indian Loan Field Verification (FI/RCU) Reports with AI extraction, geo-tagged photo evidence, offline drafts, and DOCX/PDF export.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
